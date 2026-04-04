@@ -1,0 +1,114 @@
+.navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+.navbar--scrolled {
+  border-bottom-color: #F3F4F6;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.06);
+}
+.navbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 88px;
+  gap: 24px;
+}
+.navbar__logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+.navbar__logo-img {
+  height: 70px;
+  width: 300px;
+  object-fit: contain;
+  display: block;
+}
+.navbar__logo-fallback {
+  display: none;
+  align-items: center;
+  gap: 8px;
+}
+.navbar__logo-icon { font-size: 1.6rem; }
+.navbar__logo-text {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 800;
+  font-size: 1.4rem;
+  color: #FF6B2B;
+  letter-spacing: -0.02em;
+}
+.navbar__links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex: 1;
+  justify-content: center;
+}
+.navbar__link {
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #1A1A2E;
+  transition: all 0.2s;
+  font-family: 'Nunito', sans-serif;
+}
+.navbar__link:hover { background: #FFF0E8; color: #FF6B2B; }
+.navbar__link--active { color: #FF6B2B; background: #FFF0E8; }
+.navbar__ctas { display: flex; gap: 10px; align-items: center; }
+
+/* Hamburger */
+.navbar__hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+.hamburger-line {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: #1A1A2E;
+  border-radius: 2px;
+  transition: all 0.3s;
+}
+
+/* Mobile menu */
+.navbar__mobile {
+  background: white;
+  border-top: 1px solid #F3F4F6;
+  padding: 16px 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.navbar__mobile-link {
+  padding: 12px 16px;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #1A1A2E;
+  border-radius: 8px;
+  font-family: 'Nunito', sans-serif;
+}
+.navbar__mobile-link:hover { background: #FFF0E8; color: #FF6B2B; }
+.navbar__mobile-ctas {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+}
+.navbar__mobile-ctas .btn { justify-content: center; }
+
+@media (max-width: 900px) {
+  .navbar__links { display: none; }
+  .navbar__ctas { display: none; }
+  .navbar__hamburger { display: flex; }
+}

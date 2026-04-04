@@ -1,0 +1,127 @@
+.page-hero {
+  padding: 140px 0 80px;
+  text-align: center;
+}
+.page-hero--orange { background: linear-gradient(160deg, #FFF8F4, #FFFBEA); }
+.page-hero--teal { background: linear-gradient(160deg, #E6FAFA, #F0FFFE); }
+.page-hero__inner { max-width: 700px; }
+.page-hero h1 {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 900;
+  margin-bottom: 16px;
+  color: #1A1A2E;
+}
+.page-hero p {
+  font-size: 1.1rem;
+  color: #6B7280;
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+.page-hero__ctas { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+
+/* PROBLEM */
+.parents-problem {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+.problem-list { display: flex; flex-direction: column; gap: 14px; }
+.problem-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #374151;
+  background: #F9FAFB;
+  padding: 14px 18px;
+  border-radius: 12px;
+}
+.problem-item span { color: #6B7280; font-weight: 500; }
+.parents-solution-box {
+  background: linear-gradient(135deg, #FF6B2B, #FF8C55);
+  border-radius: 24px;
+  padding: 48px 40px;
+  color: white;
+  text-align: center;
+}
+.solution-box__icon { font-size: 3rem; margin-bottom: 16px; }
+.parents-solution-box h3 { font-size: 1.6rem; font-weight: 800; margin-bottom: 12px; }
+.parents-solution-box p { font-size: 1rem; line-height: 1.7; opacity: 0.9; }
+
+/* AGE CARDS */
+.age-section { background: #F9FAFB; }
+.age-card {
+  border-radius: 20px;
+  padding: 36px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.age-card--orange { background: #FFF8F4; border: 2px solid #FFD4BC; }
+.age-card--teal { background: #F0FFFE; border: 2px solid #B3EFEE; }
+.age-card--yellow { background: #FFFDF0; border: 2px solid #FFE99A; }
+.age-card:hover { transform: translateY(-6px); box-shadow: 0 12px 40px rgba(0,0,0,0.1); }
+.age-card__range {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #9CA3AF;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+  font-family: 'Poppins', sans-serif;
+}
+.age-card__icon { font-size: 2.5rem; margin-bottom: 12px; }
+.age-card h3 { font-size: 1.2rem; font-weight: 800; margin-bottom: 8px; }
+.age-card p { font-size: 0.9rem; color: #6B7280; line-height: 1.6; flex: 1; }
+
+/* PLAY FLOW */
+.flow-section { background: linear-gradient(135deg, #FFF8F4, #E6FAFA); }
+.play-flow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0;
+}
+.play-step {
+  flex: 1;
+  min-width: 180px;
+  max-width: 240px;
+  text-align: center;
+  padding: 0 12px;
+}
+.play-step__icon { font-size: 3rem; margin-bottom: 12px; }
+.play-step h3 { font-size: 1.1rem; font-weight: 800; margin-bottom: 8px; color: #1A1A2E; }
+.play-step p { font-size: 0.875rem; color: #6B7280; line-height: 1.6; }
+.play-arrow {
+  font-size: 2rem;
+  color: #FF6B2B;
+  padding: 0 8px;
+  margin-top: 40px;
+  opacity: 0.5;
+}
+
+/* SAFETY */
+.safety-section { background: white; }
+.safety-card {
+  text-align: center;
+  padding: 32px 20px;
+  border-radius: 16px;
+  background: #F9FAFB;
+  transition: transform 0.2s;
+}
+.safety-card:hover { transform: translateY(-4px); background: #FFF8F4; }
+.safety-card__icon { font-size: 2.5rem; margin-bottom: 12px; }
+.safety-card h4 { font-size: 1rem; font-weight: 800; margin-bottom: 8px; }
+.safety-card p { font-size: 0.875rem; color: #6B7280; line-height: 1.6; }
+
+/* CTA */
+.parents-cta { background: #FFF8F4; padding: 80px 0; }
+
+@media (max-width: 768px) {
+  .parents-problem { grid-template-columns: 1fr; gap: 32px; }
+  .play-flow { flex-direction: column; align-items: center; gap: 24px; }
+  .play-arrow { display: none; }
+}
