@@ -2,6 +2,8 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
+import logo from '../assets/laarish-logo.png'
+
 
 const navLinks = [
   { label: 'For Parents', href: '/parents' },
@@ -20,8 +22,8 @@ export default function Navbar() {
         <nav className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2">
-            <span className="text-2xl">🌱</span>
-            <span className="text-xl font-bold text-brand-dark">
+            <img src={logo} alt="Laarish – Experiential Toys" className="navbar__logo-img" />
+<span className="navbar__logo-fallback">...</span> 
               Laarish<span className="text-brand-orange">.com</span>
             </span>
           </Link>
